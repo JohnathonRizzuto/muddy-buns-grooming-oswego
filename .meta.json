@@ -1,0 +1,30 @@
+{
+  "name": "Muddy Buns Grooming",
+  "town": "Oswego IL",
+  "type": "pet grooming",
+  "address": "27 Stone Hill Rd, Unit F, Oswego, IL 60543",
+  "phone": "7734145715",
+  "checklistComplete": 9,
+  "researchStartedAt": "2026-05-30T05:11:00Z",
+  "stage1FinishedAt": "2026-05-30T05:33:00Z",
+  "bookingUrl": "https://muddybuns.booksy.com/",
+  "ownerEmail": "muddybuns2023@gmail.com",
+  "ownerEmailSource": "facebook",
+  "ownerEmailType": "personal",
+  "ownerEmailNotes": "Listed on Yelp/Booksy contact + found in business search; gmail business-of-record address",
+  "outreachEligible": true,
+  "aiAssets": {
+    "logo": {
+      "source": "text_wordmark",
+      "url": null,
+      "note": "FB Graph binary fetch blocked by sandbox egress; rounded display wordmark + paw mark"
+    },
+    "hero": {
+      "source": "css_gradient_unsplash",
+      "generated": false,
+      "note": "Playful radial-gradient hero + Unsplash photo panel; Canva export hosting blocked"
+    },
+    "galleryEdited": false,
+    "galleryNote": "Adobe binary egress blocked; Unsplash + CSS grade per documented per-asset fallback"
+  }
+}
